@@ -1,0 +1,28 @@
+<div class="dashboard container">
+    <header class="dashboard-header">
+        <div class="header-actions">
+            <div class="lang-switcher">
+                <button [class.active]="currentLang === 'en'" (click)="changeLanguage('en')">EN</button>
+                <button [class.active]="currentLang === 'es'" (click)="changeLanguage('es')">ES</button>
+            </div>
+            <div class="balance-card">
+                <span class="label">{{ 'NAVBAR.BALANCE' | translate }}</span>
+                <span class="amount">{{ balance$ | async | currency:'COP':'symbol-narrow':'1.0-0' }}</span>
+            </div>
+        </div>
+    </header>
+
+
+    <app-history></app-history>
+
+    <div class="funds-grid">
+        <app-fund-card *ngFor="let fund of funds$ | async" [fund]="fund" (subscribe)="openSubscribeModal(fund)"
+            (unsubscribe)="unsubscribe(fund)">
+        </app-fund-card>
+    </div>
+
+
+    <app-notification-modal [show]="modal.show" [title]="modal.title" [message]="modal.message" [mode]="modal.mode"
+        (confirmed)="confirmSubscription($event)" (closed)="closeModal()">
+    </app-notification-modal>
+</div>

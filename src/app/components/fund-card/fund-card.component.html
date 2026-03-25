@@ -1,0 +1,20 @@
+<div class="card glass">
+    <div class="card-header">
+        <span class="category">{{ fund.category }}</span>
+        <h3>{{ fund.name }}</h3>
+    </div>
+    <div class="card-body">
+        <div class="info-row">
+            <span class="label">{{ 'FUND_CARD.MIN_AMOUNT' | translate }}</span>
+            <span class="val">{{ fund.minimumAmount | currency:'COP':'symbol-narrow':'1.0-0' }}</span>
+        </div>
+    </div>
+    <div class="card-footer">
+        <button *ngIf="!fund.subscribed" (click)="onSubscribe()" class="btn btn-primary">
+            {{ 'FUND_CARD.JOIN' | translate }}
+        </button>
+        <button *ngIf="fund.subscribed" (click)="onUnsubscribe()" class="btn btn-danger">
+            {{ 'FUND_CARD.LEAVE' | translate }}
+        </button>
+    </div>
+</div>

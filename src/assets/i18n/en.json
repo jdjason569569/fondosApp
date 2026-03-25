@@ -1,0 +1,39 @@
+{
+    "NAVBAR": {
+        "BALANCE": "Available Balance"
+    },
+    "DASHBOARD": {
+        "TITLE": "Investment Funds",
+        "SUBTITLE": "Explore and manage your investment options securely.",
+        "MODAL": {
+            "CONFIRM_TITLE": "Confirm Subscription",
+            "CONFIRM_MSG": "Do you want to join the {{name}} fund? The minimum amount is {{amount}}.",
+            "SUCCESS_TITLE": "Success",
+            "SUCCESS_MSG": "You have successfully joined the {{name}} fund.",
+            "LEAVE_MSG": "You have successfully left the {{name}} fund.",
+            "ERROR_TITLE": "Balance Validation"
+        }
+    },
+    "FUND_CARD": {
+        "MIN_AMOUNT": "Minimum Amount",
+        "JOIN": "Join Fund",
+        "LEAVE": "Leave Fund"
+    },
+    "HISTORY": {
+        "TITLE": "Transaction History",
+        "COL_ID": "ID",
+        "COL_FUND": "Fund",
+        "COL_TYPE": "Type",
+        "COL_AMOUNT": "Amount",
+        "COL_DATE": "Date",
+        "EMPTY": "No transactions recorded yet."
+    },
+    "MODAL": {
+        "NOTIFY_LABEL": "How would you like to be notified?",
+        "EMAIL": "Email",
+        "SMS": "SMS",
+        "CONFIRM": "Confirm",
+        "CANCEL": "Cancel",
+        "CLOSE": "Close"
+    }
+}

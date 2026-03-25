@@ -1,0 +1,27 @@
+<div class="modal-overlay" *ngIf="show">
+    <div class="modal-content glass">
+        <h3>{{ title }}</h3>
+        <p>{{ message }}</p>
+
+        <div *ngIf="mode === 'choice'" class="choice-container">
+            <label>{{ 'MODAL.NOTIFY_LABEL' | translate }}</label>
+            <div class="options">
+                <button (click)="select('Email')" class="opt-btn" [class.active]="selected === 'Email'">
+                    {{ 'MODAL.EMAIL' | translate }}
+                </button>
+                <button (click)="select('SMS')" class="opt-btn" [class.active]="selected === 'SMS'">
+                    {{ 'MODAL.SMS' | translate }}
+                </button>
+            </div>
+        </div>
+
+        <div class="modal-actions">
+            <button *ngIf="mode === 'choice'" (click)="confirm()" class="btn btn-confirm" [disabled]="!selected">
+                {{ 'MODAL.CONFIRM' | translate }}
+            </button>
+            <button (click)="close()" class="btn btn-close">
+                {{ (mode === 'choice' ? 'MODAL.CANCEL' : 'MODAL.CLOSE') | translate }}
+            </button>
+        </div>
+    </div>
+</div>

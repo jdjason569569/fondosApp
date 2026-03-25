@@ -1,0 +1,32 @@
+<div class="history-container glass">
+    <h2>{{ 'HISTORY.TITLE' | translate }}</h2>
+    <div class="table-wrapper">
+        <table *ngIf="(transactions$ | async)?.length; else emptyState">
+            <thead>
+                <tr>
+                    <th>{{ 'HISTORY.COL_ID' | translate }}</th>
+                    <th>{{ 'HISTORY.COL_FUND' | translate }}</th>
+                    <th>{{ 'HISTORY.COL_TYPE' | translate }}</th>
+                    <th>{{ 'HISTORY.COL_AMOUNT' | translate }}</th>
+                    <th>{{ 'HISTORY.COL_DATE' | translate }}</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let tx of transactions$ | async">
+                    <td><span class="id-tag">{{ tx.id }}</span></td>
+                    <td>{{ tx.fundName }}</td>
+                    <td>
+                        <span class="status-badge" [class.subscription]="tx.type === 'SUBSCRIPTION'">
+                            {{ tx.type }}
+                        </span>
+                    </td>
+                    <td class="amount">{{ tx.amount | currency:'COP':'symbol-narrow':'1.0-0' }}</td>
+                    <td class="date">{{ tx.date | date:'short' }}</td>
+                </tr>
+            </tbody>
+        </table>
+        <ng-template #emptyState>
+            <div class="empty-msg">{{ 'HISTORY.EMPTY' | translate }}</div>
+        </ng-template>
+    </div>
+</div>

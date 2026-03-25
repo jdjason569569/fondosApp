@@ -1,0 +1,39 @@
+{
+    "NAVBAR": {
+        "BALANCE": "Saldo Disponible"
+    },
+    "DASHBOARD": {
+        "TITLE": "Fondos de Inversión",
+        "SUBTITLE": "Explora y gestiona tus opciones de inversión de forma segura.",
+        "MODAL": {
+            "CONFIRM_TITLE": "Confirmar Suscripción",
+            "CONFIRM_MSG": "¿Deseas unirst al fondo {{name}}? El monto mínimo es {{amount}}.",
+            "SUCCESS_TITLE": "Éxito",
+            "SUCCESS_MSG": "Te has unido con éxito al fondo {{name}}.",
+            "LEAVE_MSG": "Has salido con éxito del fondo {{name}}.",
+            "ERROR_TITLE": "Validación de Saldo"
+        }
+    },
+    "FUND_CARD": {
+        "MIN_AMOUNT": "Monto Mínimo",
+        "JOIN": "Unirme al Fondo",
+        "LEAVE": "Salir del Fondo"
+    },
+    "HISTORY": {
+        "TITLE": "Historial de Transacciones",
+        "COL_ID": "ID",
+        "COL_FUND": "Fondo",
+        "COL_TYPE": "Tipo",
+        "COL_AMOUNT": "Monto",
+        "COL_DATE": "Fecha",
+        "EMPTY": "Aún no hay transacciones registradas."
+    },
+    "MODAL": {
+        "NOTIFY_LABEL": "¿Cómo te gustaría ser notificado?",
+        "EMAIL": "Correo",
+        "SMS": "SMS",
+        "CONFIRM": "Confirmar",
+        "CANCEL": "Cancelar",
+        "CLOSE": "Cerrar"
+    }
+}
